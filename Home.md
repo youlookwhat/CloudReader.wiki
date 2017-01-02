@@ -19,11 +19,13 @@
 利用SDK下的工具``uiautomatorviewer``可得知：左边的**菜单**按钮是``ToolBar``内部包裹的一个``Fragment``,其中是一个``ImageView``和一个小红点；然后中间是``HorizontalScrollView``，其中是三个``ImageView``；然而右边的搜索键则是通过设置``Menu``菜单而来，这样会有长按弹出“搜索”二字的提示。
 
 现总结出两个问题：1、``ToolBar``上按钮的设置；2、不同按钮点击的水波纹效果
-**对于1：**
-些许研究了ToolBar的使用后得知，可以直接在其内部包裹``imageview``外，还可以通过菜单文件设置：
+
+**对于1：**ToolBar``上按钮的设置
+
+些许研究了ToolBar的使用后得知，可以直接在其内部包裹``Imageview``外，还可以通过菜单文件设置：
 
 ```java
-@Override
+    @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         getMenuInflater().inflate(R.menu.main, menu);
         return true;
@@ -60,6 +62,7 @@ public boolean onOptionsItemSelected(MenuItem item) {
 这样就完成了两者点击效果不同的处理。
 
 **对于2：**不同按钮点击的水波纹效果
+
 这里不是使用``ripple``属性了，而是使用系统自带的点击水波纹选择器，给要产生点击效果的控件设置：
 
 ```java
@@ -83,7 +86,7 @@ theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
             android:background="@color/colorTheme"
             app:contentInsetStart="0.0dp"
             app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
-            app:theme="@style/ToolbarStyle">
+            app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
 
             <FrameLayout
                 android:id="@+id/ll_title_menu"
@@ -110,7 +113,7 @@ theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"
                     android:background="?attr/selectableItemBackgroundBorderless"
-                    app:theme="@style/AppTheme">
+                    app:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
                     <ImageView
                         android:id="@+id/iv_title_gank"
