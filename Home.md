@@ -4,7 +4,7 @@
 这里主要记录项目的细节优化。
 
 ### ToolBar 上的按钮点击效果
-仔细研究的人知道，网易云音乐的UI是做的很精致的，就如一个``ToolBar``为例，上面的每个按钮的点击操作都有各自的效果。这给了用户一个很好的反馈，就是如下的效果：
+仔细研究的人知道，网易云音乐的UI做的很精致，就拿一个``ToolBar``为例，上面的每个按钮的点击操作都有各自的效果。这给了用户一个很好的反馈，就是如下的效果：
 
 ![toolbar_click.gif](http://upload-images.jianshu.io/upload_images/1354448-71e53682c8ce9706.gif?imageMogr2/auto-orient/strip)
 
@@ -15,8 +15,7 @@
 #### 关于ToolBar的布局
 看到上图我们了解到一个``ToolBar``上有三种点击效果..
 
-这就有点尴尬了..不急，我们慢慢来分析：
-利用SDK下的工具``uiautomatorviewer``可得知：左边的**菜单**按钮是``ToolBar``内部包裹的一个``Fragment``,其中是一个``ImageView``和一个小红点；然后中间是``HorizontalScrollView``，其中是三个``ImageView``；然而右边的搜索键则是通过设置``Menu``菜单而来，这样会有长按弹出“搜索”二字的提示。
+这就有点尴尬了..不急，我们慢慢来分析。利用SDK下的工具``uiautomatorviewer``可得知：左边的**菜单**按钮是``ToolBar``内部包裹的一个``Fragment``,其中是一个``ImageView``和一个小红点；然后中间是``HorizontalScrollView``，其中是三个``ImageView``；右边的搜索键则是通过设置``Menu``菜单而来，这样会有长按弹出“搜索”二字的提示。
 
 现总结出两个问题：1、``ToolBar``上按钮的设置；2、不同按钮点击的水波纹效果
 
