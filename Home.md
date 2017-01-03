@@ -79,66 +79,66 @@ theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
 
 ```java
 <android.support.v7.widget.Toolbar
-            android:id="@+id/toolbar"
-            android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize"
-            android:background="@color/colorTheme"
-            app:contentInsetStart="0.0dp"
-            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
-            app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
-
-            <FrameLayout
-                android:id="@+id/ll_title_menu"
-                android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:paddingLeft="15dp"
-                android:paddingRight="15dp">
-
-                <ImageView
-                    android:id="@+id/iv_title_menu"
-                    android:layout_width="23dp"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:src="@drawable/titlebar_menu" />
-            </FrameLayout>
-
-            <HorizontalScrollView
-                android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:layout_gravity="center">
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="match_parent"
-                    android:background="?attr/selectableItemBackgroundBorderless"
-                    app:theme="@style/Theme.AppCompat.Light.NoActionBar">
-
-                    <ImageView
-                        android:id="@+id/iv_title_gank"
-                        android:layout_width="55dp"
-                        android:layout_height="wrap_content"
-                        android:layout_gravity="center"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:src="@drawable/titlebar_disco" />
-
-                    <ImageView
-                        android:id="@+id/iv_title_one"
-                        android:layout_width="55dp"
-                        android:layout_height="match_parent"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:src="@drawable/titlebar_music" />
-
-                    <ImageView
-                        android:id="@+id/iv_title_dou"
-                        android:layout_width="55dp"
-                        android:layout_height="match_parent"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:src="@drawable/titlebar_friends" />
-
-                </LinearLayout>
-
-            </HorizontalScrollView>
+	    android:id="@+id/toolbar"
+	    android:layout_width="match_parent"
+	    android:layout_height="?attr/actionBarSize"
+	    android:background="@color/colorTheme"
+	    app:contentInsetStart="0.0dp"
+	    app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+	    app:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+	
+	    <FrameLayout
+	        android:id="@+id/ll_title_menu"
+	        android:layout_width="wrap_content"
+	        android:layout_height="match_parent"
+	        android:background="?attr/selectableItemBackgroundBorderless"
+	        android:paddingLeft="15dp"
+	        android:paddingRight="15dp">
+	
+	        <ImageView
+	            android:id="@+id/iv_title_menu"
+	            android:layout_width="23dp"
+	            android:layout_height="wrap_content"
+	            android:layout_gravity="center"
+	            android:src="@drawable/titlebar_menu" />
+	    </FrameLayout>
+	
+	    <HorizontalScrollView
+	        android:layout_width="wrap_content"
+	        android:layout_height="match_parent"
+	        android:layout_gravity="center">
+	
+	        <LinearLayout
+	            android:layout_width="wrap_content"
+	            android:layout_height="match_parent"
+	            android:background="?attr/selectableItemBackgroundBorderless"
+	            app:theme="@style/Theme.AppCompat.Light.NoActionBar">
+	
+	            <ImageView
+	                android:id="@+id/iv_title_gank"
+	                android:layout_width="55dp"
+	                android:layout_height="wrap_content"
+	                android:layout_gravity="center"
+	                android:background="?attr/selectableItemBackgroundBorderless"
+	                android:src="@drawable/titlebar_disco" />
+	
+	            <ImageView
+	                android:id="@+id/iv_title_one"
+	                android:layout_width="55dp"
+	                android:layout_height="match_parent"
+	                android:background="?attr/selectableItemBackgroundBorderless"
+	                android:src="@drawable/titlebar_music" />
+	
+	            <ImageView
+	                android:id="@+id/iv_title_dou"
+	                android:layout_width="55dp"
+	                android:layout_height="match_parent"
+	                android:background="?attr/selectableItemBackgroundBorderless"
+	                android:src="@drawable/titlebar_friends" />
+	
+	        </LinearLayout>
+	
+	    </HorizontalScrollView>
 
  </android.support.v7.widget.Toolbar>
 ```
