@@ -1,7 +1,9 @@
 ## CloudReader - 云阅
 　　一款基于网易云音乐UI，使用GankIo及豆瓣api开发的符合Google Material Desgin阅读类的开源项目。项目采取的是Retrofit + RxJava + MVVM-DataBinding架构开发。
 
-这里主要记录项目的细节优化。
+2015年1月16日，网易云音乐荣膺百度中国好应用“[年度优秀视觉设计奖][1]”。这是一个跨 iPhone、Android、Web、PC、iPad、WP8、Mac、Win10UWP、Linux九大平台的音乐客户端。针对不同的平台有不同的设计规则，就我所知，Android版本基本符合Material Desgin设计原则，可以说的上是行业典范；IOS也针对其系统有另一套设计，如典型化的底部四个菜单按钮。
+
+这里主要记录项目的细节优化~
 
 ### ToolBar 上的按钮点击效果
 仔细研究的人知道，网易云音乐的UI做的很精致，就拿一个``ToolBar``为例，上面的每个按钮的点击操作都有各自的效果。这给了用户一个很好的反馈，就是如下的效果：
@@ -145,3 +147,4 @@ theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
 
 这样就得到了我们想要的效果~
 
+[1]:http://ent.163.com/15/0119/13/AGB0DAVQ00031H0O.html
