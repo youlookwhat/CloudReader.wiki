@@ -12,10 +12,12 @@
 当时布局的时候只是猜他的尺寸，后来想到去参考官方的设计规则来设计，使用了官方的尺寸后再看效果，发现基本和网易云音乐的侧边栏一致了。
 
 网易云音乐的侧边栏效果：
-![wangyi.png](http://upload-images.jianshu.io/upload_images/1354448-60effc104eac6ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+![wangyi.png](http://upload-images.jianshu.io/upload_images/1354448-60effc104eac6ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/340)
 
 自己实现的侧边栏效果：
-![Paste_Image.png](http://upload-images.jianshu.io/upload_images/1354448-60effc104eac6ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/840)
+
+![yunyue.png](http://upload-images.jianshu.io/upload_images/1354448-53521b53e5f8f976.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/340)
 
 其中，头部的背景高度和背景透明度都有微调。才能达到舒适的效果(无耻的暴露了id(～￣▽￣)～)。
 
