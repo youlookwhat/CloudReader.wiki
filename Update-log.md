@@ -1,3 +1,8 @@
+#### V3.2.0（2019-12-16）
+ - 1、[新增] 热搜词等tag处使用[圆角有色水波纹](https://github.com/youlookwhat/CloudReader/blob/master/app/src/main/res/drawable-v21/shape_ripple_tag_bg.xml)点击效果
+ - 2、[优化] 知识体系页面恢复及优化
+ - 3、[优化] banner和ByRecyclerView版本升级优化
+
 #### V3.1.0（2019-11-15）
  - 1、[优化] 将所有列表展示的地方替换为[ByRecyclerView](https://github.com/youlookwhat/ByRecyclerView)
  - 2、[优化] WebView进度条替换为[WebProgress，使其加载进度平滑过渡。](https://github.com/youlookwhat/WebProgress)
