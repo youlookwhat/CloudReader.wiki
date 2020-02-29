@@ -1,3 +1,8 @@
+#### V3.3.0（2020-02-29）
+ - 1、 [新增] 公众号页面改为发现页面，并可订制
+ - 2、[优化] 导航页面增加滑动置顶
+ - 3、[优化] 启动图、代码等部分优化
+
 #### V3.2.0（2019-12-16）
  - 1、[新增] 热搜词等tag处使用[圆角有色水波纹](https://github.com/youlookwhat/CloudReader/blob/master/app/src/main/res/drawable-v21/shape_ripple_tag_bg.xml)点击效果
  - 2、[优化] 知识体系页面恢复及优化
