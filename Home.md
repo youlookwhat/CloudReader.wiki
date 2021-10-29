@@ -154,11 +154,11 @@ theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
 说了这么多废话，进入正题~
 
 首先看官方推荐尺寸：
-![边框](http://wiki.jikexueyuan.com/project/material-design/images/components-keylinesinlists-1_large_mdpi.png)
+![边框](https://upload-images.jianshu.io/upload_images/1354448-27e5d5fdd6f5a564.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/620)
 
 然后大家可以对照着查看网易云音乐的侧边栏布局，就会发现，基本遵循了，而且还优化一下，对于头像部分显示太高，反而感觉不太搭配。当然这只是我一名Android程序员的愚见，哈哈。
 
-![元素](http://wiki.jikexueyuan.com/project/material-design/images/components-singlelinelists-8_large_mdpi.png)
+![元素](https://upload-images.jianshu.io/upload_images/1354448-42ac101a428af520.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/310)
 
 当时布局的时候只是猜他的尺寸，后来想到去参考官方的设计规则来设计，使用了官方的尺寸后再看效果，发现基本和网易云音乐的侧边栏一致了。
 
